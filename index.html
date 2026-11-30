@@ -242,6 +242,36 @@ textarea{-webkit-user-select:text;user-select:text}
 .bigmic.on{animation:pulse 1s ease-in-out infinite;background:#ff7b8a}
 @keyframes pulse{50%{transform:scale(1.08)}}
 .heard{min-height:34px;font:800 22px var(--display);color:var(--forest);text-align:center;margin-top:8px}
+/* FARM */
+.hbtn.farm{width:19%}
+.fscene{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:800/520;box-shadow:0 6px 0 var(--line);background:#b8e6a0;touch-action:manipulation}
+.fscene svg.fb,.fscene svg.ff{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
+.fscene svg.ff{z-index:5}
+.fmach{position:absolute;left:83%;top:50%;width:22%;transform:translate(-50%,-50%);z-index:1}
+.fmach svg{width:100%;height:auto;display:block}
+.fsheep{position:absolute;width:15%;transform:translate(-50%,-50%);border:0;background:none;padding:0;cursor:pointer;z-index:3;font-family:var(--body);transition:left 1s ease-in-out,top 1s ease-in-out}
+.fsheep .shp{width:100%;height:auto;display:block;filter:drop-shadow(0 4px 0 rgba(0,0,0,.08));animation:bob 2.6s ease-in-out var(--d) infinite}
+.fsheep.walk .shp{animation:hop .35s ease-in-out infinite}
+.fsheep.shake .shp{animation:shk .12s linear infinite}
+.fsheep.munch .shp{animation:hop .3s ease-in-out 3}
+@keyframes bob{50%{transform:translateY(-4%)}}
+@keyframes hop{50%{transform:translateY(-14%)}}
+@keyframes shk{0%{transform:translateX(-3%) rotate(-3deg)}50%{transform:translateX(3%) rotate(3deg)}100%{transform:translateX(-3%) rotate(-3deg)}}
+.fnm{position:absolute;top:96%;left:50%;transform:translateX(-50%);background:#fff;border-radius:99px;padding:0 8px;font:800 clamp(10px,2vw,15px) var(--display);box-shadow:0 2px 0 var(--line)}
+.fbd{position:absolute;top:-14%;left:50%;transform:translateX(-50%);background:#fff;border-radius:50%;width:34%;aspect-ratio:1;display:grid;place-items:center;box-shadow:0 2px 0 var(--line);animation:bob 1.4s ease-in-out infinite}
+.fbd .i{width:70%;height:70%}
+.fbar{position:absolute;top:-4%;left:22%;right:22%;height:7px;background:#fff;border-radius:99px;overflow:hidden;box-shadow:0 1px 0 var(--line)}
+.fbar i{display:block;height:100%;width:0;background:#7ccf8a;animation:fillbar linear forwards}
+@keyframes fillbar{to{width:100%}}
+.fbub2{margin-top:12px;background:#fff;border-radius:18px;padding:10px 14px;box-shadow:0 3px 0 var(--line);text-align:center;font:700 17px var(--body)}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:12px}
+.fact{border:0;border-radius:18px;background:#fff;box-shadow:0 4px 0 var(--line);padding:8px 4px;display:flex;flex-direction:column;align-items:center;gap:2px;cursor:pointer;font-family:var(--body);color:var(--ink)}
+.fact:active{transform:translateY(3px)}
+.fact.off{opacity:.55}
+.fact .fi{width:44px;height:44px;display:block}
+.fact .fi svg{width:100%;height:100%}
+.fact b{font:800 clamp(13px,2.4vw,18px) var(--display)}
+.fact small{font-size:clamp(11px,2vw,14px);opacity:.75}
 canvas#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:60}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 :focus-visible{outline:4px solid var(--forest);outline-offset:2px}
@@ -355,6 +385,9 @@ f_pancakes:'<ellipse cx="12" cy="18" rx="9.500" ry="3.200" fill="#d9a066"/><rect
 f_icecream:'<path d="M7.200 12.500h9.600L12 22.500z" fill="#f2c47a"/><path d="M9 14.500l3 6M13 13.500l-2 6M15 14.500l-2.600 5" stroke="#d9a066" stroke-width=".7"/><circle cx="12" cy="10.500" r="5.200" fill="#ffc2d6"/><circle cx="12" cy="6.500" r="3.800" fill="#c9efd9"/><circle cx="12.800" cy="2.600" r="1.500" fill="#ff5d73"/><circle cx="10.4" cy="11" r=".75" fill="#3a2a2a"/><circle cx="13.6" cy="11" r=".75" fill="#3a2a2a"/><path d="M11.2 12.3q.8.7 1.6 0" stroke="#7a4640" stroke-width=".7" fill="none" stroke-linecap="round"/><ellipse cx="9.2" cy="12.1" rx=".9" ry=".55" fill="#ff9fb0"/><ellipse cx="14.8" cy="12.1" rx=".9" ry=".55" fill="#ff9fb0"/>',
 f_pie:'<path d="M3 13h18l-2 7H5z" fill="#e8b777"/><ellipse cx="12" cy="13" rx="9" ry="3.800" fill="#f0c58a" stroke="#d9a066" stroke-width=".8"/><path d="M6.500 11.800l11 2.400M9 10.400l8 4.400M5.800 14.200l8-4.200M10 15.200l7-4.400" stroke="#d9a066" stroke-width=".9"/><path d="M8.500 8q-1-1.600 0-3.200M13 8q-1-1.600 0-3.200" stroke="#b9b9c9" stroke-width="1.100" fill="none" stroke-linecap="round"/><circle cx="10.4" cy="17.2" r=".75" fill="#3a2a2a"/><circle cx="13.6" cy="17.2" r=".75" fill="#3a2a2a"/><path d="M11.2 18.5q.8.7 1.6 0" stroke="#7a4640" stroke-width=".7" fill="none" stroke-linecap="round"/><ellipse cx="9.2" cy="18.3" rx=".9" ry=".55" fill="#ff9fb0"/><ellipse cx="14.8" cy="18.3" rx=".9" ry=".55" fill="#ff9fb0"/>',
 mic:'<rect x="9" y="2.500" width="6" height="11" rx="3" fill="currentColor"/><path d="M5.500 11.500a6.500 6.500 0 0 0 13 0M12 18v3.500M8.500 21.500h7" stroke="currentColor" stroke-width="1.800" fill="none" stroke-linecap="round"/>',
+f_wool:'<circle cx="12" cy="12" r="9.200" fill="#fffdfb" stroke="#e6dccd" stroke-width="1"/><path d="M5 9.500q7-4 14 1M4.500 13.500q7.500-4 15 1M6.500 17.500q5.500-3 11-.5" stroke="#e8dfd0" stroke-width=".9" fill="none"/><circle cx="9.500" cy="12" r=".9" fill="#3a2a2a"/><circle cx="14.500" cy="12" r=".9" fill="#3a2a2a"/><path d="M11 14q1 .8 2 0" stroke="#7a4640" stroke-width=".7" fill="none" stroke-linecap="round"/><ellipse cx="7.600" cy="13.700" rx="1.100" ry=".7" fill="#ff9fb0"/><ellipse cx="16.400" cy="13.700" rx="1.100" ry=".7" fill="#ff9fb0"/><path d="M18 17q3 1 2.500 4" stroke="#ff9fc0" stroke-width="1.200" fill="none" stroke-linecap="round"/>',
+f_hay:'<rect x="3" y="7" width="18" height="13" rx="3" fill="#f2cf66" stroke="#d9ac3a" stroke-width=".9"/><path d="M7 7v13M12 7v13M17 7v13" stroke="#d9ac3a" stroke-width=".8"/><path d="M5 7l-1-3M9 7l-.5-3.500M13 7l.5-3.500M17 7l1-3" stroke="#e6b94a" stroke-width="1.300" stroke-linecap="round"/><circle cx="9.500" cy="14" r=".8" fill="#3a2a2a"/><circle cx="14.500" cy="14" r=".8" fill="#3a2a2a"/><path d="M11 15.500q1 .8 2 0" stroke="#7a4640" stroke-width=".7" fill="none" stroke-linecap="round"/>',
+f_scissors:'<circle cx="7" cy="18" r="3" fill="none" stroke="#ff7b8a" stroke-width="2"/><circle cx="17" cy="18" r="3" fill="none" stroke="#ff7b8a" stroke-width="2"/><path d="M8.800 15.500L18 3.500M15.200 15.500L6 3.500" stroke="#a9b6c4" stroke-width="2.200" stroke-linecap="round"/>',
 fp:'FLOWER:#ff9fc0',fy:'FLOWER:#ffcf3f',fw:'FLOWER:#ffffff',
 balloon:'<path d="M12 2.5c4 0 6.2 3 6.2 6.6 0 3.8-2.8 6.6-6.2 6.6s-6.2-2.8-6.2-6.6C5.8 5.5 8 2.5 12 2.5z" fill="#ff7b8a"/><path d="M9 5.6c.8-.8 1.8-1.2 3-1.2" stroke="#fff" stroke-width="1.3" fill="none" stroke-linecap="round" opacity=".8"/><path d="M12 15.7l-1.4 2.2h2.8z" fill="#e0556a"/><path d="M12 18c-1.6 1.4 1.6 2.4 0 4" stroke="#8a8aa0" stroke-width="1" fill="none" stroke-linecap="round"/>',
 cake:'<rect x="4" y="12" width="16" height="8.6" rx="2.4" fill="#fff0d9" stroke="#e5d0ac"/><path d="M4 14.5c2 1.8 3 1.8 4 0 1.2 1.8 2.8 1.8 4 0 1.2 1.8 2.8 1.8 4 0 1 1.8 2 1.8 4 0V12.4c0-1.4-1-2.4-2.4-2.4H6.4C5 10 4 11 4 12.4z" fill="#ffb3c6"/><rect x="11.2" y="5.6" width="1.6" height="4.4" rx=".8" fill="#6bb7e8"/><path d="M12 2.4c1 1 1 2-0 3-1-1-1-2 0-3z" fill="#ffb347"/>',
@@ -557,7 +590,7 @@ function clearTimer(){if(G&&G.timer){clearInterval(G.timer);G.timer=0}}
 /* ---------- rendering ---------- */
 function render(keep){
   document.querySelectorAll('.sheet').forEach(e=>e.remove());
-  if(view==='home')renderHome();else if(view==='village')renderMap();else if(view==='family')renderFamily();else if(view==='cafe')renderCafe();else if(view==='game')(G.mode==='memory'?renderMemory:G.mode==='hang'?renderHang:G.mode==='cafe'?renderCafeOrder:renderQ)();else if(view==='result')renderResult();
+  if(view==='home')renderHome();else if(view==='village')renderMap();else if(view==='family')renderFamily();else if(view==='cafe')renderCafe();else if(view==='farm')renderFarm();else if(view==='game')(G.mode==='memory'?renderMemory:G.mode==='hang'?renderHang:G.mode==='cafe'?renderCafeOrder:renderQ)();else if(view==='result')renderResult();
   if(!keep)scrollTo(0,0)}
 
 function topBar(){return`<div class="row spread" style="margin-bottom:6px"><div class="chip">${RANKS[rankOf(S.earned)][1]} ${RANKS[rankOf(S.earned)][0]}</div><div class="row"><div class="chip">🌰 ${bal()}</div><button class="x" data-act="snd" aria-label="Lyd av eller på">${S.sound?'🔊':'🔇'}</button></div></div>`}
@@ -611,7 +644,7 @@ function renderMap(){
   <div class="row spread" style="margin:6px 0"><h2 style="font-size:clamp(28px,6vw,38px);color:var(--forest)">Landsbyen</h2><button class="btn ghost" data-act="go" data-v="home">← Hjem</button></div>
   <p style="margin:2px 0 0;font-size:17px">Trykk på et hus for å besøke familien. ✨ betyr at du har nok 🌰 til noe nytt.</p>
   <div class="map">${MAPBG}${FAM.map((f,i)=>{const t=S.fam[f.id]||0,mem=S.mem[f.id]||[],p=POS[i];
-    return `<button class="hbtn ${t?'':'locked'}" style="left:${p[0]}%;top:${p[1]}%" data-act="fam" data-i="${i}" aria-label="${f.n}"><span class="hs">${house(f.roof)}</span>${t?'':'<span class="hseed">🌱</span>'}${t?`<span class="hmem">${mem.slice(0,3).map(r=>'<span>'+animal(f.id,r)+'</span>').join('')}</span>`:''}<span class="hdeco">${t>=3?'🌷🎈':t>=2?'🌷🌻':''}</span>${famAction(i)?'<span class="hbadge">✨</span>':''}<span class="hname">${t?f.n.replace('Familien ',''):'🌰 '+f.cost}</span></button>`}).join('')}<button class="hbtn cafe" style="left:52%;top:45%" data-act="cafe" aria-label="Kløver-kafeen"><span class="hs">${cafeSvg()}</span><span class="hname">Kafé</span></button></div>`}
+    return `<button class="hbtn ${t?'':'locked'}" style="left:${p[0]}%;top:${p[1]}%" data-act="fam" data-i="${i}" aria-label="${f.n}"><span class="hs">${house(f.roof)}</span>${t?'':'<span class="hseed">🌱</span>'}${t?`<span class="hmem">${mem.slice(0,3).map(r=>'<span>'+animal(f.id,r)+'</span>').join('')}</span>`:''}<span class="hdeco">${t>=3?'🌷🎈':t>=2?'🌷🌻':''}</span>${famAction(i)?'<span class="hbadge">✨</span>':''}<span class="hname">${t?f.n.replace('Familien ',''):'🌰 '+f.cost}</span></button>`}).join('')}<button class="hbtn cafe" style="left:52%;top:45%" data-act="cafe" aria-label="Kløver-kafeen"><span class="hs">${cafeSvg()}</span><span class="hname">Kafé</span></button><button class="hbtn farm" style="left:10%;top:52%" data-act="farm" aria-label="Kløver-gården"><span class="hs">${farmMapSvg()}</span><span class="hname">Gård</span></button></div>`}
 
 /* ---------- family page ---------- */
 let FI=0;
@@ -749,6 +782,123 @@ function cafeMicFail(why){
   G.listening=false;const b=$('#micb');if(b)b.classList.remove('on');
   CAFEMIC=false;G.nomic=true;toast(why==='blocked'?'Mikrofonen er ikke tillatt her. Bruk ord i stedet.':'Mikrofonen virker ikke. Bruk ord i stedet.');
   renderCafeOrder()}
+
+
+/* ---------- farm ---------- */
+const GROW=40000,SHN=['Daisy','Fluffy','Cloud','Bella','Pip'],SHC=['#ff9fc0','#8dcbf2','#ffd54a','#a6e3a0','#c9a6f0'],SHCOST=[0,0,40,60,90],PRICE=5;
+const FPOS=[[20,52],[38,70],[54,50],[24,78],[60,72]],MPOS=[83,58];
+function F(){if(!S.farm||!S.farm.sheep){S.farm={sheep:[0,1].map(i=>({n:SHN[i],woolAt:0,inM:false})),wool:0}}return S.farm}
+const sst=s=>s.inM?'machine':!s.woolAt?'hungry':Date.now()>=s.woolAt?'ready':'growing';
+const slv=s=>{const st=sst(s);return st==='ready'||st==='machine'?2:st==='growing'&&(1-(s.woolAt-Date.now())/GROW)>.5?1:0};
+function sheepIn(level,c){
+  const W='#fffdfb',O='#e6dccd',skin='#f3d9c4';
+  const puff=a=>`<circle cx="${a[0]}" cy="${a[1]}" r="${a[2]}" fill="${W}" stroke="${O}" stroke-width="1.200"/>`,fl=a=>`<circle cx="${a[0]}" cy="${a[1]}" r="${a[2]}" fill="${W}"/>`;
+  let body,top;
+  if(level===2){const cs=[[50,46,23],[29,52,16],[71,52,16],[36,32,14],[64,32,14],[50,26,13],[21,42,10],[79,42,10]];body=cs.map(puff).join('')+cs.map(fl).join('');top=[[50,36,11],[39,39,7],[61,39,7]]}
+  else{body='<ellipse cx="50" cy="58" rx="26" ry="19" fill="#f7d6c9" stroke="#e8b9a8" stroke-width="1.200"/>';
+    if(level===1){const cs=[[30,54,9],[70,54,9],[40,45,9],[60,45,9],[50,62,8]];body+=cs.map(puff).join('')+cs.map(fl).join('')}
+    top=[[50,38,8]]}
+  const legs='<rect x="33" y="68" width="10" height="15" rx="5" fill="#d9b9a0"/><rect x="57" y="68" width="10" height="15" rx="5" fill="#d9b9a0"/>';
+  const head=`<ellipse cx="31" cy="55" rx="10" ry="5.500" transform="rotate(-22 31 55)" fill="${skin}" stroke="#e5c3ab"/><ellipse cx="69" cy="55" rx="10" ry="5.500" transform="rotate(22 69 55)" fill="${skin}" stroke="#e5c3ab"/><circle cx="50" cy="56" r="16" fill="${skin}" stroke="#e5c3ab" stroke-width="1.200"/>${top.map(puff).join('')}${top.map(fl).join('')}<circle cx="43.500" cy="56" r="2.600" fill="#3a2a2a"/><circle cx="56.500" cy="56" r="2.600" fill="#3a2a2a"/><circle cx="44.300" cy="55" r=".9" fill="#fff"/><circle cx="57.300" cy="55" r=".9" fill="#fff"/><ellipse cx="50" cy="61" rx="2.200" ry="1.500" fill="#ff9fb0"/><path d="M47.500 63.500q2.500 2 5 0" stroke="#7a4640" stroke-width="1.100" fill="none" stroke-linecap="round"/><ellipse cx="38" cy="62" rx="3.500" ry="2.200" fill="#ff9fb0" opacity=".8"/><ellipse cx="62" cy="62" rx="3.500" ry="2.200" fill="#ff9fb0" opacity=".8"/><path d="M63 44l8-5v10z M63 44l-1-6 9 3z" fill="${c}" stroke="rgba(0,0,0,.12)" stroke-width=".7"/><circle cx="63.500" cy="44" r="2.200" fill="${c}" stroke="rgba(0,0,0,.15)" stroke-width=".7"/>`;
+  return legs+body+head}
+const sheepSvg=(l,c)=>`<svg class="shp" viewBox="0 0 100 86" aria-hidden="true">${sheepIn(l,c)}</svg>`;
+function machineSvg(){return `<svg viewBox="0 0 120 140" aria-hidden="true"><ellipse cx="60" cy="134" rx="54" ry="5" fill="#000" opacity=".1"/><rect x="10" y="42" width="100" height="90" rx="14" fill="#b9e3f7" stroke="#8dcbf2" stroke-width="2"/><rect x="4" y="22" width="112" height="32" rx="16" fill="#ff9fc0" stroke="#e8798f" stroke-width="1.500"/><path d="M52 40l16-8M52 32l16 8" stroke="#fff" stroke-width="3" stroke-linecap="round"/><rect x="32" y="58" width="56" height="18" rx="7" fill="#fff6e8" stroke="#e5d0ac"/><text x="60" y="71.500" text-anchor="middle" font-family="Baloo 2,Trebuchet MS,sans-serif" font-weight="800" font-size="11" fill="#e8798f">KLIPP</text><path d="M26 132V104a34 34 0 0 1 68 0v28z" fill="#ffe9ef" stroke="#e8798f" stroke-width="1.500"/><circle cx="19" cy="72" r="6" fill="#ffd54a" stroke="#e0b020"/><circle cx="19" cy="72" r="2" fill="#fff6c0"/><circle cx="101" cy="68" r="4" fill="#ff5d73"/><circle cx="101" cy="80" r="4" fill="#7ccf8a"/></svg>`}
+function fenceSvg(front){
+  let o='';
+  const post=(x,y,h)=>`<rect x="${x-6}" y="${y}" width="12" height="${h}" rx="6" fill="#f0c58a" stroke="#d9a066" stroke-width="1.500"/>`;
+  if(!front){
+    for(let y=140;y<=460;y+=64){o+=post(30,y,46)+post(770,y,46)}
+    o+='<path d="M30 160V470M770 160V470" stroke="#d9a066" stroke-width="5" stroke-linecap="round"/>';
+    o+='<rect x="30" y="92" width="740" height="8" rx="4" fill="#f0c58a" stroke="#d9a066"/><rect x="30" y="112" width="740" height="8" rx="4" fill="#f0c58a" stroke="#d9a066"/>';
+    for(let x=30;x<=770;x+=46)o+=post(x,82,50)}
+  else{
+    o+='<rect x="30" y="478" width="740" height="8" rx="4" fill="#f0c58a" stroke="#d9a066"/><rect x="30" y="498" width="740" height="8" rx="4" fill="#f0c58a" stroke="#d9a066"/>';
+    for(let x=30;x<=770;x+=46)o+=post(x,466,50);
+    [[60,508],[190,511],[330,509],[470,511],[610,508],[730,510]].forEach((p,i)=>{o+=`<circle cx="${p[0]}" cy="${p[1]}" r="6" fill="${['#ff9fc0','#fff','#ffd54a'][i%3]}"/><circle cx="${p[0]}" cy="${p[1]}" r="2" fill="#ffd54a"/>`})}
+  return o}
+function farmBack(){
+  let fl='';[[110,190,'#ff9fc0'],[250,160,'#fff'],[420,200,'#ffd54a'],[560,170,'#ff9fc0'],[650,230,'#fff'],[150,300,'#ffd54a'],[360,330,'#ff9fc0'],[690,360,'#ffd54a'],[200,420,'#fff'],[520,430,'#ff9fc0'],[420,410,'#ffd54a']].forEach(p=>{fl+=`<circle cx="${p[0]}" cy="${p[1]}" r="6" fill="${p[2]}"/><circle cx="${p[0]}" cy="${p[1]}" r="2" fill="#ffd54a"/>`});
+  return `<svg class="fb" viewBox="0 0 800 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="800" height="520" fill="#cfeefa"/><ellipse cx="120" cy="40" rx="60" ry="18" fill="#fff"/><ellipse cx="170" cy="32" rx="40" ry="16" fill="#fff"/><ellipse cx="620" cy="46" rx="56" ry="16" fill="#fff"/><path d="M0 100Q200 40 420 90T800 70V130H0z" fill="#9bd68c"/><rect y="124" width="800" height="396" fill="#b8e6a0"/><path d="M0 200H800M0 300H800M0 400H800" stroke="#a9dc92" stroke-width="40" opacity=".35"/>${fl}${fenceSvg(false)}<g transform="translate(60 360)"><rect x="0" y="22" width="120" height="30" rx="10" fill="#d9a066" stroke="#c98b4a" stroke-width="2"/><path d="M8 24q15-16 30-4 15-14 30-3 16-12 32 2 8 3 12 5H8z" fill="#f2cf66"/><rect x="6" y="50" width="12" height="14" rx="3" fill="#c98b4a"/><rect x="102" y="50" width="12" height="14" rx="3" fill="#c98b4a"/></g></svg>`}
+function fsceneHtml(){
+  const f=F(),now=Date.now();
+  const sh=f.sheep.map((s,i)=>{const st=sst(s),p=s.inM?MPOS:FPOS[i];
+    const el=Math.max(0,GROW-(s.woolAt-now))/1000;
+    const bd=st==='hungry'?`<span class="fbd">${ico('f_hay')}</span>`:st==='ready'?`<span class="fbd">${ico('f_wool')}</span>`:st==='growing'?`<span class="fbar"><i style="animation-duration:${GROW}ms;animation-delay:-${el.toFixed(1)}s"></i></span>`:'';
+    return `<button class="fsheep ${st}" data-act="fsheep" data-i="${i}" style="left:${p[0]}%;top:${p[1]}%;--d:${(i*.7).toFixed(1)}s" aria-label="${s.n}">${bd}${sheepSvg(slv(s),SHC[i])}<span class="fnm">${s.n}</span></button>`}).join('');
+  return farmBack()+`<div class="fmach">${machineSvg()}</div>`+sh+`<svg class="ff" viewBox="0 0 800 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${fenceSvg(true)}</svg>`}
+function farmMapSvg(){
+  let fe='';for(let x=10;x<=110;x+=20)fe+=`<rect x="${x-3}" y="68" width="6" height="22" rx="3" fill="#f0c58a" stroke="#d9a066"/>`;
+  return `<svg class="hse" viewBox="0 0 120 100" aria-hidden="true"><ellipse cx="60" cy="92" rx="54" ry="7" fill="#9bd68c"/><rect x="62" y="22" width="48" height="46" rx="4" fill="#e8798f" stroke="#c95b73" stroke-width="1.500"/><path d="M58 26L86 6l28 20z" fill="#c95b73"/><rect x="76" y="42" width="20" height="26" rx="2" fill="#fff6e8"/><path d="M76 42l20 26M96 42L76 68" stroke="#e8798f" stroke-width="2"/><rect x="6" y="74" width="108" height="5" rx="2.500" fill="#f0c58a" stroke="#d9a066"/>${fe}<svg x="8" y="46" width="46" height="40" viewBox="0 0 100 86">${sheepIn(2,'#ff9fc0')}</svg></svg>`}
+function factsHtml(){
+  const f=F(),c={feed:f.sheep.filter(s=>sst(s)==='hungry').length,move:f.sheep.filter(s=>sst(s)==='ready').length,shear:f.sheep.filter(s=>s.inM).length,sell:f.wool};
+  const B=[['feed',ico('f_hay'),'Gi mat','sulten'],['move',sheepSvg(2,'#ff9fc0'),'Til maskinen','klare'],['shear',ico('f_scissors'),'Klipp','i maskinen'],['sell',ico('f_wool'),'Selg ull','nøster']];
+  return B.map(b=>`<button class="fact ${c[b[0]]?'':'off'}" data-act="fsel" data-a="${b[0]}"><span class="fi">${b[1]}</span><b>${b[2]}</b><small>${c[b[0]]} ${b[3]}</small></button>`).join('')}
+let FG={t:null},lastFSig='',FNOMIC=false;
+function fsig(){const f=F();return f.sheep.map(s=>sst(s)+slv(s)).join('|')+f.wool+'|'+f.sheep.length}
+function renderFarm(){
+  const f=F(),nx=f.sheep.length<5?f.sheep.length:-1;
+  app.innerHTML=`${topBar()}
+  <div class="row spread" style="margin:6px 0"><button class="btn ghost" data-act="go" data-v="village">← Kartet</button><h2 style="font-size:clamp(22px,5vw,32px);color:var(--forest)">Kløver-gården</h2></div>
+  <div class="fscene" id="fscene">${fsceneHtml()}</div>
+  <div class="fbub2" id="fbub2">Welcome to Clover Farm! Trykk på en knapp og si hva sauene skal gjøre.</div>
+  <div class="facts" id="facts">${factsHtml()}</div>
+  <div id="ftask"></div>
+  <div class="card2"><div class="row spread"><b style="font:800 22px var(--display)">Gården</b><span>${f.sheep.length}/5 sauer · ${ico('f_wool')} ${f.wool}</span></div>
+   <div style="font-size:15px;margin:6px 0">Mat gir ull etter ${GROW/1000} sekunder. Hver nøste ull selges for ${PRICE} 🌰.</div>
+   ${nx>=0?`<button class="btn ${bal()>=SHCOST[nx]?'':'ghost'}" data-act="fbuy">Ta inn ${SHN[nx]} · ${SHCOST[nx]} 🌰</button>`:'<div class="chip" style="background:#e4f6dc">⭐ Full gård</div>'}</div>`;
+  lastFSig=fsig();FG={t:null};renderFTask()}
+function fsay(t){const b=$('#fbub2');if(b)b.innerHTML=t}
+function farmTick(){if(view!=='farm'||FG.busy)return;const g=fsig();if(g===lastFSig)return;lastFSig=g;const a=$('#fscene'),b=$('#facts');if(a)a.innerHTML=fsceneHtml();if(b)b.innerHTML=factsHtml()}
+setInterval(farmTick,1000);
+const FQ={one:'one ball of wool',two:'two balls of wool',three:'three balls of wool'};
+function mkTask(act){
+  const f=F(),hun=f.sheep.filter(s=>sst(s)==='hungry'),rd=f.sheep.filter(s=>sst(s)==='ready'),im=f.sheep.filter(s=>s.inM);
+  let o;
+  if(act==='feed'){if(!hun.length)return toast('Alle sauene er mette. Vent til de har klippet ull.');
+    o={s:pick1(['Please feed the sheep.','Can you feed the sheep, please?','Give the sheep some hay, please.']),no:'Gi sauene mat'}}
+  else if(act==='move'){if(!rd.length)return toast('Ingen sau har ull klar ennå.');
+    const sh=pick1(rd),all=rd.length>1&&Math.random()<.5;o={s:all?'Sheep, please come to the machine.':sh.n+', please come to the machine.',no:all?'Be sauene gå til maskinen':'Be '+sh.n+' gå til maskinen',all,idx:f.sheep.indexOf(sh)}}
+  else if(act==='shear'){if(!im.length)return toast('Ingen sau er i maskinen. Be dem komme dit først.');
+    o={s:pick1(['Please shear the sheep.','Shear the sheep, please.']),no:'Klipp sauene'}}
+  else{if(!f.wool)return toast('Du har ingen ull å selge ennå.');
+    const n=Math.min(f.wool,3),c=FQ[['','one','two','three'][n]];o={s:pick1(['I would like to sell {c}, please.','Can I sell {c}, please?']).replace('{c}',c),no:'Selg '+n+(n>1?' nøster':' nøste')+' ull',n}}
+  o.act=act;o.tokens=o.s.split(' ');return o}
+function renderFTask(){
+  const el=$('#ftask');if(!el)return;const T=FG.t;
+  if(!T){el.innerHTML='';return}
+  const mic=SR&&!FNOMIC;
+  el.innerHTML=`<div class="card2 ftask"><div class="small">Si dette på engelsk</div><div style="font:800 22px var(--display);margin:2px 0 4px">${T.no}</div><div id="fmodel" style="font:800 19px var(--display);color:var(--forest);min-height:24px">${FG.helped?T.s:''}</div>
+  ${mic?`<div style="text-align:center;margin-top:8px"><button class="bigmic" id="fmicb" data-act="fmic" aria-label="Snakk">${ico('mic')}</button><div id="fstat" style="margin-top:6px;font-size:16px;opacity:.8">Trykk på mikrofonen og si setningen</div><div class="heard" id="fheard"></div></div>`
+  :`<div class="slots" id="fans"></div><div class="bank" id="fbank"></div><div class="row" style="justify-content:center"><button class="btn" data-act="fcheck" id="fchk" disabled>Sjekk</button></div>`}
+  <div class="row" style="justify-content:center;margin-top:10px"><button class="btn ghost" data-act="fhelp">Hjelp</button>${SR?`<button class="btn ghost" data-act="fswitch">${mic?'Bruk ord':'Bruk mikrofon'}</button>`:''}<button class="btn ghost" data-act="fclose">Avbryt</button></div></div>`;
+  if(!mic)drawFTiles();
+  el.scrollIntoView({behavior:'smooth',block:'nearest'})}
+function drawFTiles(){const T=FG.t;if(!$('#fans'))return;
+  $('#fans').innerHTML=FG.cans.length?FG.cans.map(t=>`<button class="tile in" data-act="funtile" data-id="${t.id}">${t.w}</button>`).join(''):'<div class="ph">Trykk på ordene i riktig rekkefølge</div>';
+  $('#fbank').innerHTML=FG.cbank.map(t=>`<button class="tile" data-act="ftile" data-id="${t.id}">${t.w}</button>`).join('');
+  const c=$('#fchk');if(c)c.disabled=FG.cans.length!==T.tokens.length}
+function fjudge(T,text){
+  const t=cnorm(text),pol=/please/.test(t);let ok=false;
+  if(T.act==='feed')ok=/\b(feed|fed|give|food)\b/.test(t)&&/(shee?p|ship|hay|food|grass|corn)/.test(t);
+  else if(T.act==='move')ok=/\b(come|go|walk|move|bring)\b/.test(t)&&/(machine|machin|shearing)/.test(t);
+  else if(T.act==='shear')ok=/\b(shear|sheer|share|cut|clip)\b/.test(t);
+  else if(T.act==='sell'){const cnt=T.n===1?/\b(one|1|won|a)\b/:T.n===2?/\b(two|2|to|too)\b/:/\b(three|3)\b/;ok=/\b(sell|sale|sail)\b/.test(t)&&/(wool|wall|well|ball)/.test(t)&&cnt.test(t)}
+  return{ok,pol}}
+function fdone(pol){
+  const T=FG.t;if(!T||FG.busy)return;FG.busy=true;try{rec&&rec.abort()}catch(e){}
+  const f=F(),now=Date.now();let gain=0,delay=0;
+  if(T.act==='feed'){f.sheep.forEach(s=>{if(sst(s)==='hungry'){s.woolAt=now+GROW;gain++}});
+    document.querySelectorAll('.fsheep.hungry').forEach(e=>e.classList.add('munch'))}
+  else if(T.act==='move'){const ix=T.all?f.sheep.map((s,i)=>sst(s)==='ready'?i:-1).filter(i=>i>=0):[T.idx];
+    ix.forEach(i=>{f.sheep[i].inM=true;gain++;const e=document.querySelector('.fsheep[data-i="'+i+'"]');if(e){e.classList.add('walk');e.style.left=MPOS[0]+'%';e.style.top=MPOS[1]+'%'}});delay=1100}
+  else if(T.act==='shear'){f.sheep.forEach((s,i)=>{if(s.inM){s.inM=false;s.woolAt=0;f.wool++;gain+=2;const e=document.querySelector('.fsheep[data-i="'+i+'"]');if(e){e.classList.add('shake');setTimeout(()=>{e.classList.remove('shake');e.classList.add('walk');e.style.left=FPOS[i][0]+'%';e.style.top=FPOS[i][1]+'%'},900)}}});delay=2000}
+  else{f.wool-=T.n;gain=T.n*PRICE+(pol?1:0)}
+  S.earned+=gain;save();play('combo');burst(16);
+  const tip=pol?'':'<br><span style="font-size:14px">Tips: legg til «please» for å være høflig.</span>';
+  fsay(`<b>${T.s}</b><br><span style="font-size:15px">+${gain} 🌰 · Well done!</span>${tip}`);
+  say('Well done!',.95);
+  setTimeout(()=>{FG={t:null};if(view==='farm')renderFarm();fsay(`<b>${T.s}</b><br><span style="font-size:15px">+${gain} 🌰 · Well done!</span>${tip}`)},T.act==='feed'?900:delay||500)}
+function fmicFail(why){FNOMIC=true;toast(why==='blocked'?'Mikrofonen er ikke tillatt her. Bruk ord i stedet.':'Mikrofonen virker ikke. Bruk ord i stedet.');if(FG.t){FG.listening=false;renderFTask()}}
 
 /* ---------- mini game: memory ---------- */
 function startMemory(){
@@ -1003,6 +1153,37 @@ const ACT={
   restore(){S.fam.bunny=Math.max(S.fam.bunny||0,2);S.fam.bear=Math.max(S.fam.bear||0,1);
     ['bunny','bear'].forEach(id=>{if(!S.mem[id])S.mem[id]=['mom','dad']});
     if(!S.restored){S.restored=1;S.earned+=100}save();ACT.bkclose();render();toast('Husene er tilbake!')},
+  farm(){view='farm';render()},
+  fsheep(t){const s=F().sheep[+t.dataset.i],st=sst(s),m={hungry:"I'm hungry!",growing:'My wool is growing.',ready:'My wool is ready!',machine:'I am in the machine.'};fsay(`<b>${s.n}:</b> ${m[st]}`);say(m[st],1,true)},
+  fsel(t){if(FG.busy)return;const T=mkTask(t.dataset.a);if(!T)return;FG={t:T,helped:false,cans:[],cbank:shuffle(T.tokens.map((w,i)=>({id:i,w}))),tries:0};renderFTask()},
+  fclose(){try{rec&&rec.abort()}catch(e){}FG={t:null};renderFTask()},
+  fhelp(){const T=FG.t;if(!T||FG.busy)return;FG.helped=true;const m=$('#fmodel');if(m)m.textContent=T.s;say(T.s,.85,true)},
+  fswitch(){FNOMIC=!FNOMIC;try{rec&&rec.abort()}catch(e){}if(FG.t){FG.cans=[];FG.cbank=shuffle(FG.t.tokens.map((w,i)=>({id:i,w})))}renderFTask()},
+  ftile(t){if(FG.busy)return;const i=FG.cbank.findIndex(x=>x.id==t.dataset.id);if(i<0)return;FG.cans.push(FG.cbank.splice(i,1)[0]);drawFTiles()},
+  funtile(t){if(FG.busy)return;const i=FG.cans.findIndex(x=>x.id==t.dataset.id);if(i<0)return;FG.cbank.push(FG.cans.splice(i,1)[0]);drawFTiles()},
+  fcheck(){const T=FG.t;if(!T||FG.busy)return;
+    if(FG.cans.map(x=>x.w).join(' ')===T.tokens.join(' '))fdone(/please/i.test(T.s));
+    else{FG.tries++;$('#fans').classList.add('no');setTimeout(()=>{const c=$('#fans');if(c)c.classList.remove('no')},400);play('bad');fsay('Almost! Check the word order.');if(FG.tries>=3&&!FG.helped)ACT.fhelp()}},
+  fbuy(){const f=F();if(f.sheep.length>=5)return;const i=f.sheep.length,c=SHCOST[i];
+    if(bal()<c){toast('Du trenger '+c+' 🌰 for å ta inn '+SHN[i]+'.');return}
+    S.spent+=c;f.sheep.push({n:SHN[i],woolAt:0,inM:false});save();play('buy');burst(14);renderFarm();fsay('Welcome, '+SHN[i]+'!')},
+  fmic(){
+    const T=FG.t;if(!T||FG.busy)return;
+    if(FG.listening){try{rec.stop()}catch(e){}return}
+    try{
+      rec=new SR();rec.lang='en-GB';rec.interimResults=true;rec.maxAlternatives=3;rec.continuous=false;
+      FG.listening=true;FG.heard='';FG.evald=false;const b=$('#fmicb');if(b)b.classList.add('on');
+      const ms=$('#fstat');if(ms)ms.textContent='Jeg lytter …';
+      const ev=alts=>{if(FG.busy||view!=='farm')return;const js=alts.map(a=>fjudge(T,a)),g=js.findIndex(j=>j.ok);
+        if(g>=0)return fdone(js[g].pol);
+        FG.tries=(FG.tries||0)+1;fsay(FG.tries>=3?'No worries! Try saying: '+T.s:"Sorry, I didn't catch that. Try again!");if(FG.tries>=3&&!FG.helped)ACT.fhelp();const st=$('#fstat');if(st)st.textContent='Prøv igjen. Du kan trykke Hjelp.'};
+      rec.onresult=e=>{const last=e.results[e.results.length-1];let t='';for(let i=0;i<e.results.length;i++)t+=e.results[i][0].transcript+' ';
+        FG.heard=t.trim();const h=$('#fheard');if(h)h.textContent=FG.heard;
+        if(last.isFinal&&!FG.evald){FG.evald=true;const alts=[];for(let k=0;k<last.length;k++)alts.push(last[k].transcript);alts.push(FG.heard);ev(alts)}};
+      rec.onerror=e=>{if(e.error==='not-allowed'||e.error==='service-not-allowed')fmicFail('blocked');else if(e.error==='no-speech')fsay("I didn't hear anything. Try again!");else if(e.error!=='aborted')fmicFail('error')};
+      rec.onend=()=>{FG.listening=false;const b2=$('#fmicb');if(b2)b2.classList.remove('on');if(!FG.evald&&FG.heard&&!FG.busy){FG.evald=true;ev([FG.heard])}};
+      rec.start()
+    }catch(e){fmicFail('error')}},
   cafe(){view='cafe';render()},
   cstart(){startCafe()},
   msay(t){say(t.dataset.t,.9,true);const b=$('#fbub');if(b&&view==='cafe')b.textContent=t.dataset.t},
